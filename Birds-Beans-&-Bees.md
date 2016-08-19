@@ -1,3 +1,7 @@
+#Goal 
+
+Create a responsive site where users can, based on a map interface, find out if they can keep bees, animals, and gardens to participate in hyperlocal food systems
+
 #Project Roadmap
 
 * Zoning code research (100% complete https://docs.google.com/spreadsheets/d/199shxJaRycwVGXGR46jQNyur960dnPf-L7-lIcXyKRg/edit?usp=sharing)
@@ -11,10 +15,6 @@
 * Map functionality including: address search, 'more info' popup with permitted uses by residential zoning boundary/city
     * All available in CARTO?
 * Chart for web and print that shows permitted uses by city and use (birds, bees, & beans)
-
-#Goal 
-
-Create a responsive site where users can, based on a map interface, find out if they can keep bees, animals, and gardens to participate in hyperlocal food systems
 
 #Proposed functionality
 
