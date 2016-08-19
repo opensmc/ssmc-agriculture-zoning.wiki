@@ -20,12 +20,12 @@ Create a responsive site where users can, based on a map interface, find out if 
 
 * Search by address
 * Zoning info in flyout based on user clicking on a boundary
-** Same basic information in each flyout
-** Agriculture
-** Animals
-** Bees
-** How to handle no info?
-** Link to zoning code location for more information
+    * Same basic information in each flyout
+    * Agriculture
+    * Animals
+    * Bees
+    * How to handle no info?
+    * Link to zoning code location for more information
 * View all zoning boundaries at once?
 * Select zoning boundaries by city?
 * Select permitted by attribute (agriculture, animals, bees)?
@@ -36,16 +36,16 @@ Create a responsive site where users can, based on a map interface, find out if 
 #Technology
 
 * Access to CARTO and ArcGIS.com resources
-** Preference for CARTO if possible
+    * Preference for CARTO if possible
 * SSMC site
-** Embed map on SSMC site
-** Chart on SSMC site (interactive? PDF?)
-** Planting/growing season infographic
+    * Embed map on SSMC site
+    * Chart on SSMC site (interactive? PDF?)
+    * Planting/growing season infographic
 
 #Data
 
 * Join zoning research to residential zoning boundaries
 * Simplify residential zoning boundaries by city
-** Create multipart polygons for each city?
+    * Create multipart polygons for each city?
 
 
