@@ -18,19 +18,19 @@ Create a responsive site where users can, based on a map interface, find out if 
 
 #Proposed functionality
 
-* Search by address
-* Zoning info in flyout based on user clicking on a boundary
+* Search by address (this is one of the default widgets that can be included on your map embed)
+* Zoning info in flyout (at hover over boundary)
     * Same basic information in each flyout
-    * Agriculture
-    * Animals
-    * Bees
-    * How to handle no info?
-    * Link to zoning code location for more information
+    * gardens_display, garden_pop_up
+    * chickens_display, chickens_pop_up
+    * bees_display, bees_pop_up
+    * zoning_code_URL (this can be referenced in the edit HTML section of the info window wizard)
 * View all zoning boundaries at once?
 * Select zoning boundaries by city?
 * Select permitted by attribute (agriculture, animals, bees)?
 * Menu/click based zoom to city?
 * Chart showing what is allowed in every area (20 cities/towns + unincorporated County)
+* Boundary color scheme tied to zoom level (high zoom city all one color, low zoom individual zones colors)
 * What else?
 
 #Technology
