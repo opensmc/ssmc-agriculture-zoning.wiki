@@ -31,6 +31,7 @@ Create a responsive site where users can, based on a map interface, find out if 
 * Menu/click based zoom to city?
 * Chart showing what is allowed in every area (20 cities/towns + unincorporated County)
 * Boundary color scheme tied to zoom level (high zoom city all one color, low zoom individual zones colors)
+* Toggle layer widget on Map embed (Bees layer, Chickens layer, Gardens layer) - this is a default option
 * What else?
 
 #Technology
